@@ -1,5 +1,3 @@
-Raskused/uued teadmised ja kogemused:
-
 Tiit:
 
     Raskused:
