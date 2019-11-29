@@ -1,1 +1,1 @@
-Tere tulemast grupi AG veebilehe projekti "Matemaatika tehnominutid wikisse!
+Tere tulemast grupi AG veebilehe projekti "Matemaatika tehnominutid" wikisse!
