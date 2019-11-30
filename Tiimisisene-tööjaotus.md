@@ -1,4 +1,4 @@
-Herman tegeles  pealehega (main), nii css-i kui ka html-ga.
+Herman tegeles  pealehega (main), nii CSS-i kui ka HTML-ga.
 
 Allan tegi sisulehtedele põhja ja tegi sissejuhatava lehe(front).
 
